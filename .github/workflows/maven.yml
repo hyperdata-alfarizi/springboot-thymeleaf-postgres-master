@@ -25,7 +25,7 @@ env:
   IMAGE: ${{ secrets.DOCKERHUB_USERNAME }}/springboot-thymeleaf-postgres
   IMAGE_TAG: ${{ github.run_number }}
   APP_DIR: thymeleaf-postgres
-  APP_PORT: 8094
+  APP_PORT: 8099
   # Retry with backoff when Maven Central rate-limits (HTTP 429) or is briefly unavailable
   MAVEN_ARGS: >-
     -Daether.connector.http.retryHandler.count=5
