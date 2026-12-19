@@ -1,7 +1,7 @@
 # DEV deployment: app + dedicated PostgreSQL
 # Usage on the server (next to a .env file holding POSTGRES_PASSWORD and IMAGE_TAG):
 #   docker compose -f docker-compose.dev.yml up -d
-name: thymeleaf-postgres
+name: fariz-thymeleaf-postgres
 
 services:
   db:
